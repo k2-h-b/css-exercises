@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+
+.first-button,
+.second-button {
+  font-size: 28px;
+  font-family: Helvetica, "Times New Roman", sans-serif;
+}
+
+.first-button {
+  background-color: hsla(0, 0%, 0%, 0.852);
+  color: rgba(255, 255, 255, 0.938);
+}
+
+.second-button {
+  background-color: hsla(60, 100%, 50%, 0.973);
+  color: hsla(0, 0%, 0%, 0.852);
+}
